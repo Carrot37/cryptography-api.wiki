@@ -1,1 +1,1 @@
-# Welcome to the cryptography-api wiki!
+# Welcome to the cryptography-api docs/wiki!
